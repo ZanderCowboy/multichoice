@@ -1,17 +1,7 @@
-# 436 - BoardView Ui Kit Widget
+# Fix Core Flutter Test Analyze (develop)
 
-## Multichoice home
+## QA notes
 
-- No user-facing change in the main app yet — home collections still use the existing layout
-- Cross-collection drag/drop in Multichoice is tracked separately (#437)
-
-## Board playground (dev / QA)
-
-- New local-only `Board Demo` launch config for manual board testing (`apps/board_demo`, Melos-ignored)
-- Verify vertical and horizontal boards: reorder items within a collection, move items across collections, reorder collections via header handle (edit mode)
-- Verify empty collections, insert gap while dragging, and edge auto-scroll while dragging near viewport edges
-
-## Regression smoke tests
-
-- Main app create / edit / reorder / delete tabs and entries still works as before
-- Language selection and feedback flows unchanged
+- No user-facing app changes
+- No manual QA required for this branch
+- CI-only fix so `Linting and Analysis` / `melos analyze` and `coverage:core` can resolve `flutter_test` in `core`
